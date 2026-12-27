@@ -1,27 +1,27 @@
 {
-  "app_name":"Cute Blue Alien Live Wallpapers & AI Filter",
+  "app_name": "Cute Blue Alien Live Wallpapers & AI Filter",
   "theme_color": "#3F51B5",
   "buttons": {
-    "rate_url":"https://www.amazon.com/Cute-Blue-Alien-Wallpapers-Filter/dp/B0F5TCGNWV/ref=sr_1_2?dib=eyJ2IjoiMSJ9.zN7Qr5adoM346tOs1NJbnBVTIwt4rCirXqzs0sm6zs6GmuqpYhLqdIKkBpBnr3VT0N2ukOFqnFBErXnm6Evx17AOTAfXTuXyCQYHdBTQp6s29Yxj_9nqX5J_qi3aXQ7UMnQpa7adk5s2EQHtt3diPPsgXURyvE8WGW1P8B1DLIcPo5xH9dI_3gZ2eheq0jK0Y5MhGClKGyI2__IWikzjQx6D65jrLEkpXtltZP8HbIE7OitghFvgYHtVHdDX6NTN0m5W-J9TSkpxxtZSKo3E4_SRm0NO27FodUMGudkUofI.1Or8S72vgYE_Udu6fuaIubUGweLuYjbpoDDM7qo0b5I&dib_tag=se&qid=1798328707&refinements=p_4%3Awallpaper&s=mobile-apps&search-type=ss&sr=1-2",
-    "share_text":"Check out amazing 4K Anime Wallpapers & AI Filters!",
-    "more_apps_url":"https://www.amazon.com/s?i=mobile-apps&rh=p_4%3Awallpaper&search-type=ss",
-    "privacy_url":"",
-    "show_remove_ads_button":true,
-    "show_premium_button":true,
-    "show_test_ads_button":false
+    "rate_url": "https://www.amazon.com/Cute-Blue-Alien-Wallpapers-Filter/dp/B0F5TCGNWV/ref=sr_1_2?dib=eyJ2IjoiMSJ9.zN7Qr5adoM346tOs1NJbnBVTIwt4rCirXqzs0sm6zs6GmuqpYhLqdIKkBpBnr3VT0N2ukOFqnFBErXnm6Evx17AOTAfXTuXyCQYHdBTQp6s29Yxj_9nqX5J_qi3aXQ7UMnQpa7adk5s2EQHtt3diPPsgXURyvE8WGW1P8B1DLIcPo5xH9dI_3gZ2eheq0jK0Y5MhGClKGyI2__IWikzjQx6D65jrLEkpXtltZP8HbIE7OitghFvgYHtVHdDX6NTN0m5W-J9TSkpxxtZSKo3E4_SRm0NO27FodUMGudkUofI.1Or8S72vgYE_Udu6fuaIubUGweLuYjbpoDDM7qo0b5I&dib_tag=se&qid=1798328707&refinements=p_4%3Awallpaper&s=mobile-apps&search-type=ss&sr=1-2",
+    "share_text": "Check out amazing 4K Anime Wallpapers & AI Filters!",
+    "more_apps_url": "https://www.amazon.com/s?i=mobile-apps&rh=p_4%3Awallpaper&search-type=ss",
+    "privacy_url": "https://brahistor.github.io/app1/privacy.html",
+    "show_remove_ads_button": true,
+    "show_premium_button": true,
+    "show_test_ads_button": false
   },
   "ads": {
-    "showAds":true,
-    "appodealKey":"138724514789d7f3383835df544135a5b7c3cf7c24539fd9",
-    "clicksBeforeInterstitial":3,
-    "autoShowIntervalSeconds":45,
-    "biddingEnabled":true,
+    "showAds": true,
+    "appodealKey": "138724514789d7f3383835df544135a5b7c3cf7c24539fd9",
+    "clicksBeforeInterstitial": 3,
+    "autoShowIntervalSeconds": 45,
+    "biddingEnabled": true,
     "networks": {
       "meta": true,
       "yandex": true,
-      "unity_ads":true,
+      "unity_ads": true,
       "vungle": true,
-      "mintegral":true,
+      "mintegral": true,
       "bigo_ads": true,
       "chartboost": true,
       "inmobi": true,
@@ -33,56 +33,59 @@
       "appId": "091EF1852514456AF6271D83E1FD8411"
     },
     "banner": {
-      "enabled":true,
-      "size":"BANNER",
-      "position":"BOTTOM",
-      "autoLoad":true
+      "enabled": true,
+      "size": "BANNER",
+      "position": "BOTTOM",
+      "autoLoad": true
     },
     "interstitial": {
-      "enabled":true,
-      "autoCache":true
+      "enabled": true,
+      "autoCache": true
     },
     "rewarded": {
-      "enabled":true,
-      "autoCache":true
+      "enabled": true,
+      "autoCache": true
     },
     "mrec": {
-      "enabled":true,
-      "autoLoad":true
+      "enabled": true,
+      "autoLoad": true
     },
     "native": {
-      "enabled":true,
-      "autoLoad":true
+      "enabled": true,
+      "autoLoad": true
     }
   },
- "iap": {
-    "enabled":true,
-    "lifetimeSku":"com.stitch.ohanabackground.remove_ads",
-    "subscriptionsEnabled":true,
-    "sub1mSku":"sub1mSku",
-    "sub3mSku":"3month",
-    "sub6mSku":"Premium6Months",
-    "sub12mSku":"sub12mSku"
+  "iap": {
+    "enabled": true,
+    "lifetimeSku": "com.stitch.ohanabackground.remove_ads",
+    "subscriptionsEnabled": true,
+    "sub1mSku": "sub1mSku",
+    "sub3mSku": "3month",
+    "sub6mSku": "Premium6Months",
+    "sub12mSku": "sub12mSku"
   },
   "trending": [
     "vid_0003",
-    "Cute Blue Alien_img_001"
+    "Cute Blue Alien_img_001",
+    "img_vid_0006"
   ],
   "new_releases": [
-    "Cute Blue Alien_img_002"
+    "Cute Blue Alien_img_002",
+    "img_001"
   ],
   "categories": [
     {
-      "name": "Cute Blue Alien",
+      "name": "Cute Blue Alien Live",
       "device": "all",
       "premium_only": false,
       "videos": [
         {
           "id": "vid_0003",
-          "title": "stitch",
-          "category": "Anime",
-          "thumbnail": "",
-          "video_url": "",
+          "title": "Stitch Live Wallpaper",
+          "category": "Cute Blue Alien Live",
+          "type": "image",
+          "thumbnail": "https://wallpapercat.com/w/full/b/d/4/5825388.jpg",
+          "image_url": "https://wallpapercat.com/w/full/b/d/4/5825388.jpg",
           "loop": true,
           "downloadable": true,
           "premium_only": false
@@ -97,16 +100,16 @@
       "videos": [
         {
           "id": "img_vid_0006",
-          "title": "anime",
-          "category": "anime",
+          "title": "Cute Blue Alien 1",
+          "category": "Cute Blue Alien Wallpapers",
           "image_url": "https://wallpapercat.com/w/full/b/d/4/5825388.jpg",
           "downloadable": true,
           "premium_only": false
         },
         {
           "id": "Cute Blue Alien_img_001",
-          "title": "Cute ",
-          "category": "Cute ",
+          "title": "Cute Blue Alien 2",
+          "category": "Cute Blue Alien Wallpapers",
           "image_url": "https://wallpapercave.com/wp/wp16083621.jpg",
           "premium_only": false
         },
@@ -149,14 +152,14 @@
           "id": "Cute Blue Alien_img_007",
           "title": "Cute Blue Alien Wallpaper 7",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/4/b/e/5825367.jpg",
           "premium_only": false
         },
         {
           "id": "Cute Blue Alien_img_008",
           "title": "Cute Blue Alien Wallpaper 8",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/b/4/f/5825383.jpg",
           "premium_only": false
         },
         {
@@ -175,7 +178,7 @@
         },
         {
           "id": "img_001",
-          "title": "Cute ",
+          "title": "Cute Wallpapers 1",
           "category": "Cute Wallpapers",
           "image_url": "https://wallpapercat.com/w/full/f/e/a/5827774.jpg",
           "premium_only": false
@@ -189,29 +192,29 @@
         },
         {
           "id": "img_003",
-          "title": "Cute  3",
+          "title": "Cute 3",
           "category": "Cute Wallpapers",
           "image_url": "https://wallpapercat.com/w/full/7/e/a/5825162.jpg",
           "premium_only": false
         },
         {
           "id": "img_004",
-          "title": "Cute  4",
-          "category": "Cute  Wallpapers",
+          "title": "Cute 4",
+          "category": "Cute Wallpapers",
           "image_url": "https://wallpapercat.com/w/full/3/5/5/5815090-1250x2690-phone-hd-cute-4k-wallpaper.jpg",
           "premium_only": false
         },
         {
           "id": "img_005",
-          "title": "Cute  5",
-          "category": "Cute  Wallpapers",
+          "title": "Cute 5",
+          "category": "Cute Wallpapers",
           "image_url": "https://wallpapercat.com/w/full/7/6/b/3139156-1080x2280-samsung-hd-music-anime-background.jpg",
           "premium_only": false
         },
         {
           "id": "img_006",
-          "title": "Cute  6",
-          "category": "Cute  Wallpapers",
+          "title": "Cute 6",
+          "category": "Cute Wallpapers",
           "image_url": "https://wallpapercave.com/wp/wp11909438.jpg",
           "premium_only": false
         },
@@ -224,8 +227,8 @@
         },
         {
           "id": "img_008",
-          "title": "Cute  Wallpaper 8",
-          "category": "Cute  Wallpapers",
+          "title": "Cute Wallpaper 8",
+          "category": "Cute Wallpapers",
           "image_url": "https://wallpapercave.com/wp/wp11909456.jpg",
           "premium_only": false
         },
@@ -266,8 +269,8 @@
         },
         {
           "id": "img_014",
-          "title": "anime",
-          "category": "anime",
+          "title": "Cute Blue Alien Wallpaper 14",
+          "category": "Cute Blue Alien Wallpapers",
           "image_url": "https://wallpapercat.com/w/full/3/a/8/5816736-1080x2340-iphone-hd-cool-anime-wallpaper-image.jpg",
           "premium_only": false
         },
@@ -709,49 +712,49 @@
           "id": "img_077",
           "title": "Cute Blue Alien Wallpaper 77",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/f/3/1/5825380.jpg",
           "premium_only": false
         },
         {
           "id": "img_078",
           "title": "Cute Blue Alien Wallpaper 78",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/0/4/b/5825442.jpg",
           "premium_only": false
         },
         {
           "id": "img_079",
           "title": "Cute Blue Alien Wallpaper 79",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/7/b/5/5825470.jpg",
           "premium_only": false
         },
         {
           "id": "img_080",
           "title": "Cute Blue Alien Wallpaper 80",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/a/3/8/5825488.jpg",
           "premium_only": false
         },
         {
           "id": "img_081",
           "title": "Cute Blue Alien Wallpaper 81",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/5/7/2/138972-2095x3724-mobile-hd-lilo-and-stitch-wallpaper-photo.jpg",
           "premium_only": false
         },
         {
           "id": "img_082",
           "title": "Cute Blue Alien Wallpaper 82",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercave.com/wp/wp16083621.jpg",
           "premium_only": false
         },
         {
           "id": "img_083",
           "title": "Cute Blue Alien Wallpaper 83",
           "category": "Cute Blue Alien Wallpapers",
-          "image_url": "",
+          "image_url": "https://wallpapercat.com/w/full/2/0/f/5825463.jpg",
           "premium_only": false
         }
       ]
